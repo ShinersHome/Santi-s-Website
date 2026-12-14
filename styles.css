@@ -82,3 +82,81 @@
 .mda-wordmark i{font:italic 12px Georgia,serif;color:#9b3038;border-top:2px solid #a52b35;padding-top:4px;margin-top:3px}
 .institution-note{font-size:9px!important;line-height:1.6!important;color:#82908f!important;margin:12px 0 0!important}
 @media(max-width:560px){.institution-mark-grid{gap:7px}.institution-mark{min-height:118px;padding:12px 6px}.institution-mark>span:last-child{font-size:8px}.mda-wordmark strong{font-size:18px}.mda-wordmark small{font-size:6px}}
+
+
+/* Darker, more legible visual system */
+:root{--paper:#e9ece8;--ink:#17242b;--muted:#53636a;--line:#cbd4d0;--blue:#426d7c;--deep:#102832}
+body{background:var(--paper);font-size:16px}
+.site-header{background:rgba(233,236,232,.95);border-bottom-color:#cbd4d0}
+.hero-intro{font-size:17px;line-height:1.85;color:#4f6067}
+.nav{font-size:13px}
+.eyebrow{font-size:12px}
+.section-aside{font-size:15px;line-height:1.85;color:#53636a}
+.intro-band,.about-section,.talk-section{background:#dfe5e0}
+.intro-statement{font-size:clamp(27px,3.2vw,42px)}
+.research-card{background:#e1e7e2;border-color:#d1dad5}
+.research-feature{background:#d9e2dd}
+.research-card p,.timeline-main>p:last-child,.talk-copy>p:not(.eyebrow){font-size:14px;line-height:1.9}
+.card-foot,.card-index,.timeline-date{font-size:10px}
+.methods-strip p{font-size:13px}
+.publication h3{font-size:18px}
+.publication p{font-size:14px;line-height:1.75}
+.publication a{font-size:11px}
+.publication-blurb{font-size:14px!important;line-height:1.8!important}
+.pub-year{font-size:12px}
+.timeline-org{font-size:14px}
+.timeline-date{font-size:11px}
+.talk-title{font-size:20px}
+.talk-meta{font-size:11px;line-height:1.8}
+.education-list p{font-size:14px}
+.education-list span{font-size:11px}
+.credentials-grid li strong{font-size:15px}
+.credentials-grid li span{font-size:13px}
+.contact-right p{font-size:15px}
+.social-links a{font-size:11px}
+.spatial-figure figcaption strong{font-size:16px}
+.spatial-figure figcaption span{font-size:13px}
+.spatial-credit{font-size:11px}
+.institution-mark>span:last-child{font-size:11px}
+.institution-note{font-size:10px!important}
+.lab-experience{margin-top:76px;padding-top:55px;border-top:1px solid var(--line)}
+.lab-section-heading{display:grid;grid-template-columns:1fr 1.1fr;column-gap:50px;align-items:end;margin-bottom:30px}
+.lab-section-heading .eyebrow{grid-column:1/-1;margin-bottom:14px}
+.lab-section-heading h3{font:600 clamp(34px,4vw,49px)/1.06 var(--display);letter-spacing:-.065em;margin:0}
+.lab-section-heading h3 em{font-family:var(--serif);font-weight:400;color:var(--blue)}
+.lab-section-heading>p:last-child{font-size:15px;line-height:1.8;color:var(--muted);margin:0 0 4px;max-width:540px}
+.lab-card-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lab-card{position:relative;display:flex;flex-direction:column;min-height:530px;padding:30px;background:#dfe6e1;border:1px solid #cbd6d0;overflow:hidden}
+.lab-card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:#8b9f9b}
+.lab-card-mccarty:before{background:#6d8992}
+.lab-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+.lab-period,.lab-number,.lab-category{font:10px var(--mono);letter-spacing:.1em;color:#61757a}
+.lab-number{font-size:12px;color:#8a9896}
+.lab-category{margin:0 0 13px;color:var(--blue)}
+.lab-card h3{font:600 clamp(25px,2.7vw,34px)/1.1 var(--display);letter-spacing:-.055em;margin:0 0 10px}
+.lab-principal{font-size:13px;font-weight:700;color:#56686d;margin:0 0 22px}
+.lab-description,.lab-contribution{font-size:14px;line-height:1.85;color:#4e6066;margin:0 0 16px}
+.lab-contribution{padding:15px 17px;background:rgba(255,255,255,.42);border-left:2px solid #78949a}
+.lab-tags{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 24px}
+.lab-tags span{font:9px var(--mono);letter-spacing:.025em;color:#52676d;border:1px solid #bac9c4;padding:7px 9px}
+.lab-link{margin-top:auto;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #c3cfca;padding-top:17px;font-size:13px;font-weight:700;color:#315e6d}
+.lab-link span{font-size:17px}
+.lab-link:hover{color:#172f39}
+@media(max-width:800px){
+ .lab-section-heading{grid-template-columns:1fr;gap:18px}
+ .lab-section-heading .eyebrow{grid-column:auto}
+ .lab-card-grid{grid-template-columns:1fr}
+ .lab-card{min-height:0}
+}
+@media(max-width:560px){
+ .hero-intro{font-size:15px}
+ .section-aside{font-size:14px}
+ .publication h3{font-size:16px}
+ .publication p{font-size:13px}
+ .publication-blurb{font-size:13px!important}
+ .lab-experience{margin-top:55px;padding-top:40px}
+ .lab-card{padding:23px}
+ .lab-card h3{font-size:28px}
+ .lab-description,.lab-contribution{font-size:13px}
+ .lab-section-heading>p:last-child{font-size:14px}
+}
