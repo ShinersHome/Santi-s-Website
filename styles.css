@@ -446,3 +446,11 @@ h1 em,h2 em,.intro-statement span{color:#9ac7cb}
   .about-copy{text-align:center}
   .contact-layout{display:flex;align-items:center}
 }
+
+
+/* Separate invited presentation within the seminar section */
+.talk-event-secondary{margin-top:30px;padding-top:24px;border-top:1px solid #cbd5d2}
+.talk-event-secondary .eyebrow{margin:0 0 10px}
+.talk-event-secondary h3{font:600 21px/1.3 var(--display);letter-spacing:-.035em;margin:0 0 8px;color:var(--ink)}
+.talk-event-secondary .talk-meta{margin:8px 0 14px}
+.talk-event-secondary>p:not(.eyebrow):not(.talk-meta){font-size:14px;line-height:1.8;color:#53636a;margin:0 0 18px}
