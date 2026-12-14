@@ -540,3 +540,62 @@ main section[id],main div[id]{scroll-margin-top:140px}
   #education .edu-institution img{width:34px;height:34px}
   .journal-cover{width:125px}
 }
+
+
+/* Larger, more legible education credentials */
+#education .education-list-logos>div{
+  grid-template-columns:100px minmax(0,1fr);
+  align-items:center;
+  padding:34px 0;
+}
+#education .education-list-logos>div>span{
+  font-size:19px;
+}
+#education .education-list p{
+  font-size:23px;
+  line-height:1.7;
+}
+#education .education-list strong{
+  font-size:27px;
+  line-height:1.35;
+}
+#education .edu-institution{
+  font-size:24px;
+  gap:18px;
+  margin-top:12px;
+}
+#education .edu-institution img{
+  width:108px;
+  height:108px;
+  padding:8px;
+}
+#education .education-list small{
+  display:inline-block;
+  margin-top:10px;
+  font-size:18px;
+  line-height:1.6;
+}
+@media(max-width:800px){
+  #education .education-list-logos>div{
+    grid-template-columns:76px minmax(0,1fr);
+    padding:28px 0;
+  }
+  #education .edu-institution{font-size:20px}
+  #education .edu-institution img{width:88px;height:88px}
+  #education .education-list strong{font-size:23px}
+  #education .education-list p{font-size:20px}
+  #education .education-list small{font-size:16px}
+}
+@media(max-width:560px){
+  #education .education-list-logos>div{
+    grid-template-columns:1fr;
+    gap:10px;
+    padding:24px 0;
+  }
+  #education .education-list-logos>div>span{font-size:16px}
+  #education .education-list strong{font-size:21px}
+  #education .education-list p{font-size:18px}
+  #education .edu-institution{font-size:18px;gap:14px}
+  #education .edu-institution img{width:76px;height:76px}
+  #education .education-list small{font-size:15px}
+}
