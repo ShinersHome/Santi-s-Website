@@ -599,3 +599,39 @@ main section[id],main div[id]{scroll-margin-top:140px}
   #education .edu-institution img{width:76px;height:76px}
   #education .education-list small{font-size:15px}
 }
+
+
+/* Research page heading and theme-label refinements */
+#research .section-heading h2{
+  font:600 clamp(44px,5.2vw,68px)/1.08 var(--display);
+  letter-spacing:-.07em;
+  color:#edf2f2;
+}
+#research .section-heading h2 em{
+  font:inherit;
+  font-style:normal;
+  color:inherit;
+}
+#research .section-aside{
+  max-width:820px;
+  font-size:18px;
+  line-height:1.9;
+  color:#b7c5ca;
+}
+#research .card-index{
+  display:block;
+  margin:0 0 22px;
+  font:600 15px/1.4 var(--mono);
+  letter-spacing:.12em;
+  color:#9ac7cb;
+}
+#research .card-index span{
+  color:#9ac7cb;
+  font:inherit;
+  letter-spacing:inherit;
+}
+@media(max-width:560px){
+  #research .section-heading h2{font-size:clamp(38px,10vw,52px)}
+  #research .section-aside{font-size:16px;line-height:1.8}
+  #research .card-index{font-size:13px}
+}
