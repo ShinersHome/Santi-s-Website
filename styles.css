@@ -635,3 +635,46 @@ main section[id],main div[id]{scroll-margin-top:140px}
   #research .section-aside{font-size:16px;line-height:1.8}
   #research .card-index{font-size:13px}
 }
+
+
+/* Consistent display typography across Experience page section headings */
+#experience>.section-heading h2,
+#labs .lab-section-heading h3,
+#talks .talk-copy h2,
+#credentials>.section-heading h2{
+  font:600 clamp(42px,5vw,64px)/1.05 var(--display);
+  letter-spacing:-.07em;
+  color:#edf2f2;
+}
+#labs .lab-section-heading h3 em,
+#experience>.section-heading h2 em,
+#talks .talk-copy h2 em,
+#credentials>.section-heading h2 em{
+  font:inherit;
+  font-style:normal;
+  color:inherit;
+}
+#labs .lab-section-heading h3{margin:0}
+#publications>.section-heading h2{
+  font:600 clamp(42px,5vw,64px)/1.05 var(--display);
+  letter-spacing:-.07em;
+  color:#edf2f2;
+}
+#publications>.section-heading h2 em{font:inherit;font-style:normal;color:inherit}
+#publications .section-aside a{
+  color:#9ac7cb;
+  text-decoration:underline;
+  text-decoration-color:#64858c;
+  text-underline-offset:4px;
+  font-weight:600;
+}
+#publications .section-aside a:hover{color:#e5eeee}
+@media(max-width:560px){
+  #experience>.section-heading h2,
+  #labs .lab-section-heading h3,
+  #talks .talk-copy h2,
+  #credentials>.section-heading h2,
+  #publications>.section-heading h2{
+    font-size:clamp(38px,10vw,52px);
+  }
+}
