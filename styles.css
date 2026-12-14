@@ -64,3 +64,21 @@
 .spatial-credit a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .publication-blurb{font-size:12px!important;line-height:1.75!important;color:#52636a!important;margin:10px 0 10px!important;max-width:900px}
 @media(max-width:700px){.spatial-gallery{grid-template-columns:1fr}.spatial-figure-wide{grid-row:auto}.spatial-figure img,.spatial-figure:not(.spatial-figure-wide) img{max-height:none}.spatial-showcase{padding-top:75px;padding-bottom:75px}}
+
+
+/* Institutional marks */
+.institution-marks{margin-top:42px;padding-top:25px;border-top:1px solid #cbd5d2}
+.institution-marks>.eyebrow{margin-bottom:18px}
+.institution-mark-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.institution-mark{min-height:132px;padding:16px 12px 13px;background:rgba(255,255,255,.58);border:1px solid #d8e0dc;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;text-align:center;transition:transform .2s,border-color .2s,background .2s}
+.institution-mark:hover{transform:translateY(-3px);border-color:#9eafb0;background:#fff}
+.institution-mark img{display:block;max-width:100%;height:54px;object-fit:contain}
+.cornell-mark img{width:58px;height:58px}
+.tamu-mark img{width:58px;height:58px}
+.institution-mark>span:last-child{font:10px var(--mono);line-height:1.4;color:#647279}
+.mda-wordmark{height:58px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;line-height:1}
+.mda-wordmark small{font:7px var(--mono);letter-spacing:.08em;color:#66747a;margin-bottom:4px}
+.mda-wordmark strong{font:600 22px Georgia,serif;letter-spacing:-.06em;color:#4e5b60}
+.mda-wordmark i{font:italic 12px Georgia,serif;color:#9b3038;border-top:2px solid #a52b35;padding-top:4px;margin-top:3px}
+.institution-note{font-size:9px!important;line-height:1.6!important;color:#82908f!important;margin:12px 0 0!important}
+@media(max-width:560px){.institution-mark-grid{gap:7px}.institution-mark{min-height:118px;padding:12px 6px}.institution-mark>span:last-child{font-size:8px}.mda-wordmark strong{font-size:18px}.mda-wordmark small{font-size:6px}}
