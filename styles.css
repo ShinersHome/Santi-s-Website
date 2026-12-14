@@ -358,3 +358,91 @@ h1 em,h2 em,.intro-statement span{color:#9ac7cb}
   .spatial-gallery-four .spatial-figure>a{aspect-ratio:1.35/1;min-height:190px}
   .spatial-gallery-four .spatial-figure figcaption{padding:18px}
 }
+
+
+/* Centered section hierarchy and full-name wordmark */
+.wordmark{
+  font-size:18px;
+  letter-spacing:-.055em;
+  white-space:nowrap;
+}
+.wordmark span{display:none}
+.section-heading{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:0;
+  margin-bottom:54px;
+}
+.section-heading h2,
+.about-layout h2{
+  margin:0;
+  text-align:center;
+}
+.section-heading .eyebrow{
+  justify-content:center;
+}
+.section-aside{
+  max-width:720px;
+  margin:22px auto 0;
+  text-align:center;
+}
+.about-layout{
+  display:block;
+  max-width:850px;
+}
+.about-layout>div:first-child{
+  position:static;
+  margin:0 auto 28px;
+  text-align:center;
+}
+.about-layout h2{max-width:none}
+.about-copy{
+  max-width:760px;
+  margin:0 auto;
+  text-align:center;
+}
+.about-lead{max-width:740px;margin-left:auto;margin-right:auto}
+.about-copy>p:not(.about-lead){max-width:700px;margin-left:auto;margin-right:auto}
+.education-list{text-align:left}
+.intro-grid{
+  display:block;
+  max-width:900px;
+  text-align:center;
+}
+.intro-statement{max-width:900px;margin:0 auto}
+.lab-section-heading{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:16px;
+}
+.lab-section-heading .eyebrow{justify-content:center;margin:0}
+.lab-section-heading h3{text-align:center}
+.lab-section-heading>p:last-child{max-width:720px;margin:0 auto;text-align:center}
+.contact-section>.eyebrow{text-align:center;justify-content:center}
+.contact-layout{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:28px;
+  padding:35px 0 85px;
+}
+.contact-layout h2{font-size:clamp(56px,8vw,100px);margin:0}
+.contact-right{max-width:600px}
+.contact-right p{max-width:560px}
+.social-links{justify-content:center}
+@media(max-width:800px){
+  .section-heading{display:flex;align-items:center;text-align:center}
+  .section-aside{margin:20px auto 0}
+  .about-layout{display:block}
+}
+@media(max-width:560px){
+  .wordmark{font-size:15px;letter-spacing:-.045em}
+  .about-layout{gap:0}
+  .about-copy{text-align:center}
+  .contact-layout{display:flex;align-items:center}
+}
