@@ -457,3 +457,25 @@ h1 em,h2 em,.intro-statement span{color:#9ac7cb}
 
 
 .talk-event-title{font:500 15px/1.7 var(--display);letter-spacing:-.015em;color:var(--ink);margin:0 0 18px;max-width:540px}
+
+
+/* Multi-page navigation and in-page section tabs */
+.site-header{z-index:100}
+.nav a.active,.nav a[aria-current="page"]{color:var(--blue)}
+.nav a[aria-current="page"]:not(.nav-cta){position:relative}
+.nav a[aria-current="page"]:not(.nav-cta):after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:2px;background:var(--blue)}
+.page-subnav-wrap{position:sticky;top:73px;z-index:80;background:rgba(11,17,23,.94);backdrop-filter:blur(14px);border-bottom:1px solid #263640}
+.page-subnav{display:flex;align-items:center;justify-content:center;gap:clamp(18px,3vw,42px);max-width:1180px;margin:0 auto;padding:14px 24px;overflow-x:auto;scrollbar-width:none}
+.page-subnav::-webkit-scrollbar{display:none}
+.page-subnav a{white-space:nowrap;color:#9eafb5;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;transition:color .2s}
+.page-subnav a:hover{color:#d8e9e9}
+main>section:first-of-type{scroll-margin-top:140px}
+main section[id],main div[id]{scroll-margin-top:140px}
+@media(max-width:800px){
+ .page-subnav-wrap{top:65px}
+ .page-subnav{justify-content:flex-start;padding:12px 20px;gap:24px}
+}
+@media(max-width:560px){
+ .page-subnav a{font-size:9px}
+ .nav a[aria-current="page"]:not(.nav-cta):after{display:none}
+}
