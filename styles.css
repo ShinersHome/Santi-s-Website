@@ -63,6 +63,7 @@
 .spatial-credit{font-size:10px;line-height:1.7;color:#78868a;margin:18px 0 0}
 .spatial-credit a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .publication-blurb{font-size:12px!important;line-height:1.75!important;color:#52636a!important;margin:10px 0 10px!important;max-width:900px}
+.author-note{font-size:11px;line-height:1.6;color:var(--muted);margin:0 0 10px;}
 @media(max-width:700px){.spatial-gallery{grid-template-columns:1fr}.spatial-figure-wide{grid-row:auto}.spatial-figure img,.spatial-figure:not(.spatial-figure-wide) img{max-height:none}.spatial-showcase{padding-top:75px;padding-bottom:75px}}
 
 
