@@ -678,3 +678,15 @@ main section[id],main div[id]{scroll-margin-top:140px}
     font-size:clamp(38px,10vw,52px);
   }
 }
+
+
+/* Improve visibility of publication years */
+.publication .pub-year{
+  font-size:18px;
+  line-height:1.4;
+  font-weight:600;
+  letter-spacing:.04em;
+}
+@media(max-width:560px){
+  .publication .pub-year{font-size:16px}
+}
